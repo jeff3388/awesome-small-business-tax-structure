@@ -511,6 +511,8 @@ for income in [60000, 100000, 150000]:
 
 For modeling your net take-home pay under different entity structures and salary levels, [TaxLogic.cc](https://taxlogic.cc) provides free salary calculators covering all 50 US states.
 
+[SmartBizCalc](https://smartbizcalc.com) — Free browser-based calculators covering self-employment tax, quarterly estimated tax, S-Corp salary optimization, LLC vs S-Corp comparison, payroll tax, and 1099 vs W-2 cost analysis. No signup required.
+
 ---
 
 ## Contributing
